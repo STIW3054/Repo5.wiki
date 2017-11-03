@@ -1,2 +1,2 @@
  ## Gantt Chart Group 5
-$git gantt chart.jpg
+file:///C:/Users/acer/Desktop/gantt%20chart.jpg
